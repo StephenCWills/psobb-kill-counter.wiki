@@ -7,7 +7,7 @@ There are five dimensions by which individual counters are stored so they can be
 * Area (Forest, Caves, Mines, Ruins, etc.)
 * Monster type
 
-With a few exceptions, the kill counter for a particular monster type is incremented by 1 when a monster of that type is brought to zero HP for the first time. Perhaps the most significant implication of this is that the kill counter will go up regardless of who in your party gets the kill. Counting kills this way not only simplifies the logic in the addon, but also improves the accuracy of the data when analyzing probabilities based on the drop tables.
+[[With a few exceptions|Edge-cases]], the kill counter for a particular monster type is incremented by 1 when a monster of that type is brought to zero HP for the first time. Perhaps the most significant implication of this is that the kill counter will go up regardless of who in your party gets the kill. Counting kills this way not only simplifies the logic in the addon, but also improves the accuracy of the data when analyzing probabilities based on the drop tables.
 
 ### How is the data stored?
 The kill counters are stored in a file called `kill-counters.txt`, which will typically be located at the root directory of your PSO installation. The name and location of this file can be changed by modifying the `cfgFileName` variable toward the top of the init.lua script.
