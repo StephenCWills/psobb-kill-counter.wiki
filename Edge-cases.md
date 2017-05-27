@@ -9,6 +9,9 @@ Once the player has lowered their HP below a certain amount, Poison Lilies begin
 ### Pan Arms
 When a Pan Arms appears, data is automatically allocated for the Pan Arms as well as its split form, Hidoom and Migium. When damage is done to a Pan Arms, Hidoom and Migium's HP remains the same until the Pan Arms splits. When damage is done to Hidoom and Migium, the Pan Arms immediately takes that amount of damage. If the Pan Arms is slain, the Kill Counter works as normal and simply increments the Pan Arms counter. However, if Hidoom and Migium are killed, it increments all three counters. The workaround for this is rather simple: don't increment the Pan Arms counter if Hidoom and Migium are at 0 HP.
 
+### Dubchics
+Individually, Dubchics aren't permanently slain until the player has brought their HP to zero five times. The Kill Counter must check another memory address to determine the number of times that Dubchic has been slain. Alternatively, the player may kill an entire wave of Dubchics by destroying the Dubwitch that spawned along with them. If a Dubwitch is destroyed, the Kill Counter checks the wave identifier of each of the Dubchics to determine if they spawned in the same wave as the Dubwitch and counts the kills accordingly.
+
 ### De Rol Le/Barba Ray
 These two bosses have exoskeletons that the player must break through before they can actually start doing damage to the boss' main body. Because the game must apply special logic for these boss fights, their HP is stored in an entirely different memory location.
 
