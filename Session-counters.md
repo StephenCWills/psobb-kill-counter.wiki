@@ -40,7 +40,7 @@ The session data is designed to be saved in a way that makes it easier for the u
 
 Two additional overlay windows have been added to display session data. The first is the Session Kill Counters window which displays the kill counter data for the current play session using the same logic described in the [[How it works]] page. The second is the Session Info Counters window which displays information about meseta earned, experience earned, and time spent.
 
-The first three lines of the Session Info Counters window display information about meseta earned. The first is just a flat number indicating the amount of meseta earned during the current play session. The second line displays the amount of meseta earned over your time spent in the play session. The third line displays the amount of meseta earned over your time spent in the dungeon. If you have lost meseta, these lines will all display negative numbers.
+In the Session Info Counters window, the first three lines of display information about meseta earned. The first of these lines is just a flat number indicating the amount of meseta earned during the current play session. The second line displays the amount of meseta earned over your time spent in the play session. The third line displays the amount of meseta earned over your time spent in the dungeon. If you have lost meseta, these lines will all display negative numbers.
 
 The next three lines display information about experience earned. These show the same three statistics as the first three lines, but the addon uses experience earned for the calculations instead of meseta earned. Since you cannot lose experience, these lines will never display negative numbers.
 
