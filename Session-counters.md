@@ -24,7 +24,7 @@ timeSpent=1186
 timeSpentInDungeon=1110
 ```
 
-The `timeSpent` value represents the total number of seconds the player remained in the play session. The `timeSpentInDungeon` value represents the total number of seconds the player spent in the dungeon during that session.
+The `timeSpent` value represents the total number of seconds the player remained in the play session. The `timeSpentInDungeon` value represents the total number of seconds the player spent on Ragol during that session.
 
 By default, the session data is not saved automatically by the addon as the saved data is currently not used by the addon itself. The user must opt in by placing a folder named `sessions` in the root of their PSO installation. If the addon detects that the `sessions` folder exists, it will begin to automatically drop both of these files into that folder for each play session. The addon follows these rules to determine whether to create or update saved session data.
 
